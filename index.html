@@ -1,62 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danielle Delgado Sosnowska - Portfolio</title>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-
-    <!-- Link CSS File -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
 </head>
-
 <body>
 
-    <!-- nav bar -->
-    <nav>
-        <a href="#hero" class="nav-logo">Danielle Delgado Sosnowska</a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+  <nav>
+    <div class="nav-logo">Danielle Delgado Sosnowska</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-    <main>
-        <!-- hero -->
-         <section id="hero">
-            <div class="fade-in">
-                <div class="hero-eyebrow"><span class="dot"></span>Open to opportunities!</div>
-                <h1 class="hero-name">Hi, I'm <em>Danielle Delgado Sosnowska</em></h1>
-                <p class="hero-subtitle">A high school student-athlete passionate about software engineering and cybersecurity. MORE TO BE ADDED / CHANGED HERE !</p>
-                <div class="hero-actions">
-                    <a href="#projects" class="btn-primary">View my work</a>
-                    <a href="#contact" class="btn-secondary">Get in touch</a>
-                </div>
-            </div>
-            <div class="hero-avatar fade-in">YN</div>
-         </section>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg-circle"></div>
+    <div class="hero-bg-circle"></div>
+    <div class="hero-bg-circle"></div>
+    <div class="hero-line"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Available for Internships · 2025</span>
+      <h1 class="hero-name">Danielle<br><em>Delgado Sosnowska</em></h1>
+      <p class="hero-role">Cybersecurity &amp; Software Engineering</p>
+      <p class="hero-desc">Computer science student with a focus on security research and full-stack development. I build things that are both resilient and elegant.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
 
-         <!-- about me -->
-          <section id="about">
-            <div class="fade-in">
-                <span class="section-label">About me</span>
-                <h2 class="section-title">A little about who I am</h2>
-            </div>
-            <div class="about-grid fade-in">
-                <div class="about-text">
-                    <p>I'm a high school student based in Morris Plains, with a deep interest in how software and security combine. write more !!</p>
-                    <p>When I'm not coding, you can find me playing volleyball, at work, or trying different CTF challenges and learning open-source tools.</p>
-                    <p></p>
-                </div>
-            </div>
-          </section>
-    </main>
-    
-    
-<script src="script.js"></script>
+  <!-- About -->
+  <section id="about">
+    <div class="section-label">About</div>
+    <h2 class="section-title">A little about me.</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a computer science student passionate about the intersection of security and software engineering. I love finding vulnerabilities before attackers do and building systems that are secure by design.</p>
+        <p>When I'm not studying, I'm working on CTF challenges, contributing to open-source tools, or exploring new technologies.</p>
+      </div>
+      <div>
+        <p class="section-label" style="margin-bottom: 1rem;">Skills &amp; Tools</p>
+        <div class="skills-grid">
+          <span class="skill-tag highlight">Network Security</span>
+          <span class="skill-tag highlight">Penetration Testing</span>
+          <span class="skill-tag highlight">Python</span>
+          <span class="skill-tag highlight">C / C++</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Wireshark</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Bash</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects-section">
+    <div class="section-label">Projects</div>
+    <h2 class="section-title">Selected work.</h2>
+    <div class="projects-grid">
+
+      <!-- Featured -->
+      <div class="project-card featured">
+        <div>
+          <div class="project-number">01 — Featured</div>
+          <span class="project-type">Cybersecurity</span>
+          <h3 class="project-title">Network Intrusion Detection System</h3>
+          <p class="project-desc">A machine-learning powered IDS that analyzes traffic patterns in real time, flagging anomalies with 94% accuracy on benchmark datasets.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">scikit-learn</span>
+            <span class="stack-tag">Wireshark</span>
+            <span class="stack-tag">Flask</span>
+          </div>
+          <a href="project.html" class="project-link">View Project →</a>
+        </div>
+        <div class="featured-visual">
+          <div class="terminal">
+            <div class="terminal-line">scanning 192.168.1.0/24</div>
+            <div class="terminal-line">hosts found: 12</div>
+            <div class="terminal-line">anomaly detected: port 4444</div>
+            <div class="terminal-line">alert level: HIGH</div>
+            <div><span class="terminal-cursor"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="project-card">
+        <div class="project-number">02</div>
+        <span class="project-type">Full Stack</span>
+        <h3 class="project-title">Secure File Vault</h3>
+        <p class="project-desc">End-to-end encrypted file storage app with zero-knowledge architecture. Files are encrypted client-side before upload.</p>
+        <div class="project-stack">
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">Node.js</span>
+          <span class="stack-tag">AES-256</span>
+        </div>
+        <a href="project.html" class="project-link">View Project →</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="project-card">
+        <div class="project-number">03</div>
+        <span class="project-type">Security Research</span>
+        <h3 class="project-title">CTF Write-ups Repository</h3>
+        <p class="project-desc">Documented solutions and methodologies from 30+ Capture the Flag competitions, covering web, crypto, and binary exploitation.</p>
+        <div class="project-stack">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">pwntools</span>
+          <span class="stack-tag">GDB</span>
+        </div>
+        <a href="project.html" class="project-link">View Project →</a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="project-card">
+        <div class="project-number">04</div>
+        <span class="project-type">Systems</span>
+        <h3 class="project-title">Lightweight OS Kernel</h3>
+        <p class="project-desc">A minimal Unix-like kernel written in C, featuring basic process scheduling, virtual memory, and a simple filesystem.</p>
+        <div class="project-stack">
+          <span class="stack-tag">C</span>
+          <span class="stack-tag">x86 Assembly</span>
+          <span class="stack-tag">QEMU</span>
+        </div>
+        <a href="project.html" class="project-link">View Project →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title">Let's connect.</h2>
+    <div class="contact-inner">
+      <p class="contact-intro">Actively seeking summer internships in cybersecurity and software engineering. Open to research roles, security teams, and engineering positions.</p>
+      <div class="contact-info">
+        <div class="contact-row">
+          <span class="contact-label">Email</span>
+          <span class="contact-value"><a href="mailto:you@email.com">you@email.com</a></span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value"><a href="#">linkedin.com/in/yourname</a></span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value"><a href="#">github.com/yourname</a></span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Resume</span>
+          <span class="contact-value"><a href="#">Download PDF →</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Danielle Delgado Sosnowska · Built with care
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
